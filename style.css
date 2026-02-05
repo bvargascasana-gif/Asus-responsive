@@ -126,6 +126,9 @@ header{
 }
 
 @media screen and (max-width: 1025px){
+    nav{
+        display: none;
+    }
     .header__nav-list{
         display: none;
     }
